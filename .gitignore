@@ -1,0 +1,7 @@
+# Local tooling / editor artifacts
+.codegraph/
+log.txt
+micro.prof
+.DS_Store
+*.swp
+*~

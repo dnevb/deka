@@ -1,0 +1,8 @@
+filetype: deka-list
+
+rules:
+    # Directories are rendered with a trailing slash followed by padding.
+    # Search result rows contain a colon, so this only matches browse rows.
+    - "bold default": "^[^:]*/ +\\S*$"
+    # Right-aligned git status column (M/A/D/?).
+    - "bold default": "[MAD?]$"
